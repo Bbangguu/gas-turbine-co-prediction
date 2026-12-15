@@ -2,16 +2,13 @@
 
 UCI **Gas Turbine CO and NOx Emission Data Set**의 2011~2015년 자료로 CO 농도를 예측하는 기계학습 회귀 프로젝트입니다.
 
-## Google Colab 실행 방법 (중요)
+## 실행 방법
 
-1. 아래 링크에서 노트북을 엽니다. **GitHub 업로드가 완료된 후** 정상 동작합니다.
-   - [Open in Google Colab](https://colab.research.google.com/github/Bbangguu/gas-turbine-co-prediction/blob/main/gas_turbine_co_prediction.ipynb)
-2. 상단의 **런타임 → 모두 실행**을 누릅니다. Colab(Python 3, CPU 환경) 및 인터넷 연결이 필요합니다.
-3. **첫 번째 셀**에서 GitHub 공개 저장소 전체를 `/content/gas-turbine-co-prediction`으로 복제합니다. 5개 CSV는 자동으로 `/content/gas-turbine-co-prediction/data/`에서 읽어옵니다. **Google Drive 마운트나 CSV 개별 업로드는 필요 없습니다.**
-4. CatBoost 설치 셀(`%pip install -q catboost`)이 먼저 실행된 뒤, 아래쪽의 `search = GridSearchCV(...)` 및 `search.fit(...)` 셀까지 모두 실행해야 합니다. **GridSearchCV는 시간이 걸릴 수 있습니다.**
-5. 마지막 셀에서 2015년 테스트 MAE, RMSE, R² 및 고농도 CO MAE를 확인합니다.
+1. GitHub의 ipynb 파일을 Google Colab에서 엽니다.
+2. 런타임 → 모두 실행을 선택합니다.
+3. 데이터는 GitHub의 data 폴더에서 자동으로 불러옵니다.
 
-**주의:** 마지막 셀만 실행해서 `NameError: search is not defined`가 뜨면 `런타임 → 모두 실행`을 선택하세요. 처음 셀에서 `FileNotFoundError`가 나면 저장소에 `data/gt_2011.csv`부터 `data/gt_2015.csv`까지 모두 업로드됐는지 확인하세요.
+데이터 경로: /content/gas-turbine-co-prediction/data/
 
 ## GitHub 파일 구성
 
@@ -51,7 +48,7 @@ gas-turbine-co-prediction/
 - GridSearchCV 검증 MAE: **0.5957**
 - 2015년 최종 테스트: **MAE 1.0454 / RMSE 1.5962 / R² 0.4898**
 
-위 수치는 **가장 최근 원본 Colab에 기록되어 있던 실행 결과**를 기준으로 작성했습니다. 제출용 노트북은 결과 출력 캐시를 제거했으며, 새로운 Colab에서 `모두 실행`으로 재현해 주세요.
+위 수치는 Colab에 기록되어 있던 실행 결과를 기준으로 작성했습니다.
 
 ## 데이터 출처
 
