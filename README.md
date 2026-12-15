@@ -8,12 +8,13 @@ UCI **Gas Turbine CO and NOx Emission Data Set**의 2011~2015년 자료로 CO �
 
 1. [Google Colab에서 노트북 열기](https://colab.research.google.com/github/Bbangguu/gas-turbine-co-prediction/blob/main/gas_turbine_co_prediction.ipynb)
 2. 상단 메뉴에서 **런타임 → 모두 실행**을 선택합니다.
-3. 첫 번째 셀에서 GitHub 저장소를 다운로드하고, 두 번째 셀에서 `data` 폴더의 CSV 파일을 자동으로 불러옵니다.
+3. 첫 번째 셀에서 GitHub 저장소를 다운로드하고, `data` 폴더의 CSV 파일을 자동으로 불러옵니다.
 4. 모든 셀의 실행이 완료되면 마지막 셀에서 최종 예측 결과를 확인할 수 있습니다.
 
 **데이터 폴더:** `/content/gas-turbine-co-prediction/data/`
 
 **데이터 구성**
+
 - `gt_2011.csv` ~ `gt_2013.csv`: 학습
 - `gt_2014.csv`: 검증
 - `gt_2015.csv`: 테스트
