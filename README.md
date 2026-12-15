@@ -2,13 +2,25 @@
 
 UCI **Gas Turbine CO and NOx Emission Data Set**의 2011~2015년 자료로 CO 농도를 예측하는 기계학습 회귀 프로젝트입니다.
 
-## 실행 방법
+## Google Colab 실행 방법
 
-1. GitHub의 ipynb 파일을 Google Colab에서 엽니다.
-2. 런타임 → 모두 실행을 선택합니다.
-3. 데이터는 GitHub의 data 폴더에서 자동으로 불러옵니다.
+**실행 환경:** Google Colab (Python 3, 인터넷 연결 필요)
 
-데이터 경로: /content/gas-turbine-co-prediction/data/
+1. [Google Colab에서 노트북 열기](https://colab.research.google.com/github/Bbangguu/gas-turbine-co-prediction/blob/main/gas_turbine_co_prediction.ipynb)
+2. 상단 메뉴에서 **런타임 → 모두 실행**을 선택합니다.
+3. 첫 번째 셀에서 GitHub 저장소를 다운로드하고, 두 번째 셀에서 `data` 폴더의 CSV 파일을 자동으로 불러옵니다.
+4. 모든 셀의 실행이 완료되면 마지막 셀에서 최종 예측 결과를 확인할 수 있습니다.
+
+**데이터 폴더:** `/content/gas-turbine-co-prediction/data/`
+
+**데이터 구성**
+- `gt_2011.csv` ~ `gt_2013.csv`: 학습
+- `gt_2014.csv`: 검증
+- `gt_2015.csv`: 테스트
+
+별도의 Google Drive 연결이나 데이터 파일 업로드는 필요하지 않습니다.
+
+**주의:** 처음부터 순서대로 실행해야 하며, GridSearchCV 학습에는 시간이 걸릴 수 있습니다.
 
 ## GitHub 파일 구성
 
